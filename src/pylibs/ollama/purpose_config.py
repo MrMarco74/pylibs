@@ -3,9 +3,9 @@ internal test-automation GUI:
 
 {
   "ollama_url": "http://localhost:11434",
-  "test_llm": "codellama:latest",
-  "judge_llm": "llama3:latest",
-  "code_llm": "deepseek-coder:latest",
+  "test_llm": "qwen3.6-35b-a3b-abliterated-mtp",
+  "judge_llm": "gemma4:12b-it-qat",
+  "code_llm": "qwen3.6-35b-a3b-abliterated-mtp",
   "vision_llm": "",
   "cached_models": []
 }
